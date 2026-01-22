@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeX Store - Topup Robux & Gamepass Termurah</title>
+  <meta name="description" content="CodeX Store - Tempat topup Robux & Gamepass termurah dengan pembayaran langsung via WhatsApp.">
+  <meta name="keywords" content="topup robux, gamepass murah, roblox indonesia, codex store, robux murah">
+  <meta name="author" content="CodeX Store">
+
+  <!-- Open Graph untuk preview di WhatsApp/FB -->
+  <meta property="og:title" content="CodeX Store - Topup Robux & Gamepass Termurah">
+  <meta property="og:description" content="Topup Robux & Gamepass murah dengan pembayaran langsung via WhatsApp.">
+  <meta property="og:image" content="https://codexstore.id/logo.png">
+  <meta property="og:url" content="https://codexstore.id">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin:0; padding:0;
+      color:#eee;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      min-height: 100vh;
+    }
+    header {
+      text-align:center; padding:30px 20px;
+    }
+    h1 {
+      color:#00ffcc;
+      font-size:2.4em;
+      text-shadow:0 0 5px #000,0 0 10px #000,0 0 20px #000,0 0 40px #00ffcc;
+    }
+    section {
+      max-width:900px; margin:40px auto; padding:20px;
+      background:rgba(34,34,34,0.9);
+      border-radius:10px;
+      box-shadow:0 0 15px rgba(0,255,204,0.3);
+    }
+    h2 {
+      color:#00ffcc;
+      text-shadow:0 0 8px #00ffcc;
+      margin-bottom:15px;
+    }
+    ul {list-style:none; padding:0;}
+    ul li {margin:8px 0;}
+    form {
+      max-width:400px; margin:20px auto;
+      background:rgba(26,26,26,0.9);
+      padding:20px; border-radius:10px;
+      box-shadow:0 0 15px rgba(0,255,204,0.4);
+    }
+    label {display:block; margin-top:10px;}
+    input, select {
+      width:100%; padding:10px; margin-top:5px;
+      border:none; border-radius:5px;
+      background:#333; color:#eee;
+    }
+    input:focus, select:focus {
+      outline:none; box-shadow:0 0 8px #00ffcc;
+    }
+    button {
+      margin-top:20px; width:100%; padding:12px;
+      background:#00ffcc; border:none; border-radius:5px;
+      font-size:16px; cursor:pointer;
+      color:#111; font-weight:bold;
+      box-shadow:0 0 10px #00ffcc;
+    }
+    button:hover {background:#00ccaa;}
+    footer {
+      text-align:center; padding:20px; font-size:14px; color:#aaa;
+    }
+    @media (max-width:480px) {
+      h1 {font-size:1.6em;}
+      section, form {padding:15px;}
+      button {font-size:14px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CodeX Store<br>Topup Robux & Gamepass Termurah</h1>
+  </header>
+
+  <section>
+    <h2>🎮 Tentang Kami</h2>
+    <p>CodeX Store adalah tempat topup Robux dan Gamepass paling murah dan terpercaya di Indonesia. Dengan integrasi pembayaran langsung via WhatsApp, kami memastikan proses cepat, aman, dan nyaman untuk semua gamer Roblox.</p>
+  </section>
+
+  <section>
+    <h2>💎 Paket Robux</h2>
+    <ul>
+      <li>100 Robux - Rp11.000</li>
+      <li>200 Robux - Rp22.000</li>
+      <li>300 Robux - Rp33.000</li>
+      <li>400 Robux - Rp44.000</li>
+      <li>500 Robux - Rp55.000</li>
+      <li>600 Robux - Rp66.000</li>
+      <li>700 Robux - Rp77.000</li>
+      <li>800 Robux - Rp88.000</li>
+      <li>900 Robux - Rp99.000</li>
+      <li>1000 Robux - Rp110.000</li>
+    </ul>
+  </section>
+
+  <form id="topupForm">
+    <label>Username Roblox:</label>
+    <input type="text" id="username" required>
+    
+    <label>Link Gamepass:</label>
+    <input type="url" id="gamepass" required>
+    
+    <label>Pilih Paket Robux:</label>
+    <select id="robux" required>
+      <option value="100 Robux - Rp11.000">100 Robux - Rp11.000</option>
+      <option value="200 Robux - Rp22.000">200 Robux - Rp22.000</option>
+      <option value="300 Robux - Rp33.000">300 Robux - Rp33.000</option>
+      <option value="400 Robux - Rp44.000">400 Robux - Rp44.000</option>
+      <option value="500 Robux - Rp55.000">500 Robux - Rp55.000</option>
+      <option value="600 Robux - Rp66.000">600 Robux - Rp66.000</option>
+      <option value="700 Robux - Rp77.000">700 Robux - Rp77.000</option>
+      <option value="800 Robux - Rp88.000">800 Robux - Rp88.000</option>
+      <option value="900 Robux - Rp99.000">900 Robux - Rp99.000</option>
+      <option value="1000 Robux - Rp110.000">1000 Robux - Rp110.000</option>
+    </select>
+    
+    <button type="button" onclick="sendWhatsApp()">Kirim ke WhatsApp</button>
+  </form>
+
+  <section>
+    <h2>📲 Cara Topup</h2>
+    <ol>
+      <li>Isi Username Roblox dan link Gamepass.</li>
+      <li>Pilih paket Robux sesuai kebutuhan.</li>
+      <li>Klik tombol <strong>Kirim ke WhatsApp</strong>.</li>
+      <li>Admin akan memverifikasi pembayaran dan membeli Gamepass Anda.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>📝 Tutorial Membuat Gamepass Roblox</h2>
+    <p><strong>Langkah 1:</strong> Buka halaman <em>My Creations</em> di roblox.com/develop?View=13, lalu klik tempat (place) Anda.</p>
+    <p><strong>Langkah 2:</strong> Pilih <em>Associated Items > Passes > Create a Pass</em>. Unggah gambar, beri nama, dan deskripsi.</p>
+    <p><strong>Langkah 3:</strong> Aktifkan <em>Item for Sale</em> di menu Sales, masukkan harga sesuai instruksi (ingat, Roblox mengambil 30%).</p>
+    <p><strong>Langkah 4:</strong> Simpan perubahan. Gamepass Anda siap dibeli oleh CodeX Store setelah pembayaran diverifikasi.</p>
+  </section>
+
+  <section>
+    <h2>⭐ Testimoni </h2>
+    <p>WhatsApp: <a href="https://whatsapp.com/channel/0029Vb7VsnB6GcGC1OO2o931" target="_blank">Klik untuk chat</a></p>
+    <p>
+  </section>
+
+  <section>
+    <h2>❓ FAQ</h2>
+    <p><strong>Apakah aman topup di CodeX Store?</strong><br>Ya, semua transaksi diverifikasi dan dilakukan langsung melalui WhatsApp.</p>
+    <p><strong>Berapa lama proses topup?</strong><br>Biasanya hanya beberapa menit setelah pembayaran diverifikasi.</p>
+    <p><strong>Apakah harga sudah termasuk pajak Roblox?</strong><br>Ya, harga sudah disesuaikan dengan potongan 30% dari Roblox.</p>
+  </section>
+
+  <section>
+    <h2>📞 Hubungi Kami</h2>
+    <p>WhatsApp: <a href="https://api.whatsapp.com/send?phone=6285362187740" target="_blank">Klik untuk chat</a></p>
+    <p>
